@@ -1,0 +1,4 @@
+interface:
+  display_name: "编曲拆解 › 精选版（Arrangement Study Lite）"
+  short_description: "从视频或已有长笔记中挑出最值得学的编曲手法，优先照顾我口述的重点。"
+  default_prompt: "用 $arrangement-study-lite 从视频或完整版笔记中挑重点，按音色讲清楚，附最有用的试听对照。"

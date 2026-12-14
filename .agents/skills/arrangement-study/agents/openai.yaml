@@ -1,0 +1,4 @@
+interface:
+  display_name: "编曲拆解（Arrangement Study）"
+  short_description: "从制作视频拆解配器、乐理和音色，默认精选重点，也可完整还原工程讲解。"
+  default_prompt: "用 $arrangement-study 完整拆解这段制作视频，按原片顺序写进一篇 Obsidian 笔记。"
